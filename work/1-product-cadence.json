@@ -1,0 +1,1204 @@
+﻿{
+    "scope":  {
+                  "purpose":  "Exploratory cadence for issue #2; not final active, retention, or account filtering for issue #5.",
+                  "time_zone":  "Asia/Ho_Chi_Minh (timestamps already in Vietnam time; no conversion)",
+                  "named_classes":  [
+                                        "AI20K Level 3-4",
+                                        "AI20K Level 2",
+                                        "3A",
+                                        "3B",
+                                        "2A",
+                                        "2B"
+                                    ],
+                  "included_accounts":  2036,
+                  "excluded_accounts":  79,
+                  "excluded_groups":  [
+                                          "labcoach-k3",
+                                          "dev",
+                                          "(không ghi)"
+                                      ],
+                  "active_day_rule":  "At least one event on a calendar date; deduplicated by user and date.",
+                  "week_rule":  "Monday-Sunday calendar weeks with activity; boundary weeks may be partial; not retention.",
+                  "gap_rule":  "Calendar-day distance between consecutive distinct active dates of each user."
+              },
+    "sessions_all_accounts":  {
+                                  "row_count":  5560,
+                                  "user_count":  611,
+                                  "first_timestamp":  "2026-09-25 05:31:31",
+                                  "last_timestamp":  "2026-11-30 17:31:47",
+                                  "users_active_on_multiple_dates":  397,
+                                  "median_active_dates_per_user":  2,
+                                  "consecutive_active_date_gaps":  {
+                                                                       "count":  1396,
+                                                                       "median_days":  2,
+                                                                       "one_day":  673,
+                                                                       "two_to_three_days":  313,
+                                                                       "four_to_seven_days":  222,
+                                                                       "over_seven_days":  188
+                                                                   },
+                                  "active_user_calendar_weeks":  {
+                                                                     "count":  1149,
+                                                                     "median_active_dates":  1,
+                                                                     "one_to_three_active_dates":  1043,
+                                                                     "seven_active_dates":  5
+                                                                 },
+                                  "daily_unique_users":  [
+                                                             {
+                                                                 "date":  "2026-09-25",
+                                                                 "users":  3
+                                                             },
+                                                             {
+                                                                 "date":  "2026-09-26",
+                                                                 "users":  3
+                                                             },
+                                                             {
+                                                                 "date":  "2026-09-27",
+                                                                 "users":  10
+                                                             },
+                                                             {
+                                                                 "date":  "2026-09-28",
+                                                                 "users":  3
+                                                             },
+                                                             {
+                                                                 "date":  "2026-09-30",
+                                                                 "users":  4
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-01",
+                                                                 "users":  2
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-02",
+                                                                 "users":  4
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-03",
+                                                                 "users":  2
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-06",
+                                                                 "users":  3
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-07",
+                                                                 "users":  1
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-08",
+                                                                 "users":  3
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-09",
+                                                                 "users":  2
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-11",
+                                                                 "users":  1
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-12",
+                                                                 "users":  3
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-13",
+                                                                 "users":  25
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-14",
+                                                                 "users":  52
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-15",
+                                                                 "users":  25
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-16",
+                                                                 "users":  9
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-17",
+                                                                 "users":  3
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-18",
+                                                                 "users":  1
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-19",
+                                                                 "users":  4
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-20",
+                                                                 "users":  3
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-21",
+                                                                 "users":  3
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-22",
+                                                                 "users":  1
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-23",
+                                                                 "users":  4
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-24",
+                                                                 "users":  2
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-25",
+                                                                 "users":  1
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-26",
+                                                                 "users":  4
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-27",
+                                                                 "users":  2
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-28",
+                                                                 "users":  3
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-29",
+                                                                 "users":  2
+                                                             },
+                                                             {
+                                                                 "date":  "2026-10-30",
+                                                                 "users":  2
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-01",
+                                                                 "users":  1
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-02",
+                                                                 "users":  1
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-03",
+                                                                 "users":  4
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-04",
+                                                                 "users":  2
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-05",
+                                                                 "users":  33
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-06",
+                                                                 "users":  28
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-07",
+                                                                 "users":  3
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-08",
+                                                                 "users":  23
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-09",
+                                                                 "users":  177
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-10",
+                                                                 "users":  181
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-11",
+                                                                 "users":  123
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-12",
+                                                                 "users":  126
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-13",
+                                                                 "users":  93
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-14",
+                                                                 "users":  72
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-15",
+                                                                 "users":  45
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-16",
+                                                                 "users":  116
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-17",
+                                                                 "users":  84
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-18",
+                                                                 "users":  52
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-19",
+                                                                 "users":  39
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-20",
+                                                                 "users":  39
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-21",
+                                                                 "users":  33
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-22",
+                                                                 "users":  48
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-23",
+                                                                 "users":  42
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-24",
+                                                                 "users":  39
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-25",
+                                                                 "users":  54
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-26",
+                                                                 "users":  38
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-27",
+                                                                 "users":  115
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-28",
+                                                                 "users":  65
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-29",
+                                                                 "users":  60
+                                                             },
+                                                             {
+                                                                 "date":  "2026-11-30",
+                                                                 "users":  81
+                                                             }
+                                                         ],
+                                  "rows_by_hour_vn":  [
+                                                          {
+                                                              "hour":  "00",
+                                                              "rows":  183
+                                                          },
+                                                          {
+                                                              "hour":  "01",
+                                                              "rows":  68
+                                                          },
+                                                          {
+                                                              "hour":  "02",
+                                                              "rows":  32
+                                                          },
+                                                          {
+                                                              "hour":  "03",
+                                                              "rows":  26
+                                                          },
+                                                          {
+                                                              "hour":  "04",
+                                                              "rows":  6
+                                                          },
+                                                          {
+                                                              "hour":  "05",
+                                                              "rows":  12
+                                                          },
+                                                          {
+                                                              "hour":  "06",
+                                                              "rows":  37
+                                                          },
+                                                          {
+                                                              "hour":  "07",
+                                                              "rows":  99
+                                                          },
+                                                          {
+                                                              "hour":  "08",
+                                                              "rows":  319
+                                                          },
+                                                          {
+                                                              "hour":  "09",
+                                                              "rows":  956
+                                                          },
+                                                          {
+                                                              "hour":  "10",
+                                                              "rows":  232
+                                                          },
+                                                          {
+                                                              "hour":  "11",
+                                                              "rows":  260
+                                                          },
+                                                          {
+                                                              "hour":  "12",
+                                                              "rows":  204
+                                                          },
+                                                          {
+                                                              "hour":  "13",
+                                                              "rows":  132
+                                                          },
+                                                          {
+                                                              "hour":  "14",
+                                                              "rows":  533
+                                                          },
+                                                          {
+                                                              "hour":  "15",
+                                                              "rows":  281
+                                                          },
+                                                          {
+                                                              "hour":  "16",
+                                                              "rows":  349
+                                                          },
+                                                          {
+                                                              "hour":  "17",
+                                                              "rows":  346
+                                                          },
+                                                          {
+                                                              "hour":  "18",
+                                                              "rows":  308
+                                                          },
+                                                          {
+                                                              "hour":  "19",
+                                                              "rows":  146
+                                                          },
+                                                          {
+                                                              "hour":  "20",
+                                                              "rows":  173
+                                                          },
+                                                          {
+                                                              "hour":  "21",
+                                                              "rows":  238
+                                                          },
+                                                          {
+                                                              "hour":  "22",
+                                                              "rows":  346
+                                                          },
+                                                          {
+                                                              "hour":  "23",
+                                                              "rows":  274
+                                                          }
+                                                      ]
+                              },
+    "sessions_named_classes":  {
+                                   "row_count":  5276,
+                                   "user_count":  601,
+                                   "first_timestamp":  "2026-09-25 05:31:31",
+                                   "last_timestamp":  "2026-11-30 17:31:47",
+                                   "users_active_on_multiple_dates":  390,
+                                   "median_active_dates_per_user":  2,
+                                   "consecutive_active_date_gaps":  {
+                                                                        "count":  1352,
+                                                                        "median_days":  2,
+                                                                        "one_day":  641,
+                                                                        "two_to_three_days":  309,
+                                                                        "four_to_seven_days":  218,
+                                                                        "over_seven_days":  184
+                                                                    },
+                                   "active_user_calendar_weeks":  {
+                                                                      "count":  1128,
+                                                                      "median_active_dates":  1,
+                                                                      "one_to_three_active_dates":  1027,
+                                                                      "seven_active_dates":  4
+                                                                  },
+                                   "daily_unique_users":  [
+                                                              {
+                                                                  "date":  "2026-09-25",
+                                                                  "users":  2
+                                                              },
+                                                              {
+                                                                  "date":  "2026-09-26",
+                                                                  "users":  2
+                                                              },
+                                                              {
+                                                                  "date":  "2026-09-27",
+                                                                  "users":  10
+                                                              },
+                                                              {
+                                                                  "date":  "2026-09-28",
+                                                                  "users":  2
+                                                              },
+                                                              {
+                                                                  "date":  "2026-09-30",
+                                                                  "users":  2
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-02",
+                                                                  "users":  4
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-03",
+                                                                  "users":  2
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-06",
+                                                                  "users":  3
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-08",
+                                                                  "users":  3
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-09",
+                                                                  "users":  2
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-11",
+                                                                  "users":  1
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-12",
+                                                                  "users":  1
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-13",
+                                                                  "users":  20
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-14",
+                                                                  "users":  46
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-15",
+                                                                  "users":  23
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-16",
+                                                                  "users":  9
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-17",
+                                                                  "users":  3
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-19",
+                                                                  "users":  3
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-20",
+                                                                  "users":  3
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-21",
+                                                                  "users":  3
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-22",
+                                                                  "users":  1
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-23",
+                                                                  "users":  3
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-24",
+                                                                  "users":  2
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-25",
+                                                                  "users":  1
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-26",
+                                                                  "users":  4
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-27",
+                                                                  "users":  2
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-28",
+                                                                  "users":  3
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-29",
+                                                                  "users":  2
+                                                              },
+                                                              {
+                                                                  "date":  "2026-10-30",
+                                                                  "users":  2
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-01",
+                                                                  "users":  1
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-03",
+                                                                  "users":  2
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-05",
+                                                                  "users":  31
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-06",
+                                                                  "users":  27
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-07",
+                                                                  "users":  2
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-08",
+                                                                  "users":  22
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-09",
+                                                                  "users":  176
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-10",
+                                                                  "users":  180
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-11",
+                                                                  "users":  123
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-12",
+                                                                  "users":  125
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-13",
+                                                                  "users":  92
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-14",
+                                                                  "users":  71
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-15",
+                                                                  "users":  44
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-16",
+                                                                  "users":  115
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-17",
+                                                                  "users":  82
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-18",
+                                                                  "users":  50
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-19",
+                                                                  "users":  38
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-20",
+                                                                  "users":  38
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-21",
+                                                                  "users":  32
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-22",
+                                                                  "users":  48
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-23",
+                                                                  "users":  42
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-24",
+                                                                  "users":  38
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-25",
+                                                                  "users":  53
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-26",
+                                                                  "users":  37
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-27",
+                                                                  "users":  115
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-28",
+                                                                  "users":  65
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-29",
+                                                                  "users":  59
+                                                              },
+                                                              {
+                                                                  "date":  "2026-11-30",
+                                                                  "users":  81
+                                                              }
+                                                          ],
+                                   "rows_by_hour_vn":  [
+                                                           {
+                                                               "hour":  "00",
+                                                               "rows":  172
+                                                           },
+                                                           {
+                                                               "hour":  "01",
+                                                               "rows":  68
+                                                           },
+                                                           {
+                                                               "hour":  "02",
+                                                               "rows":  32
+                                                           },
+                                                           {
+                                                               "hour":  "03",
+                                                               "rows":  26
+                                                           },
+                                                           {
+                                                               "hour":  "04",
+                                                               "rows":  6
+                                                           },
+                                                           {
+                                                               "hour":  "05",
+                                                               "rows":  12
+                                                           },
+                                                           {
+                                                               "hour":  "06",
+                                                               "rows":  37
+                                                           },
+                                                           {
+                                                               "hour":  "07",
+                                                               "rows":  96
+                                                           },
+                                                           {
+                                                               "hour":  "08",
+                                                               "rows":  317
+                                                           },
+                                                           {
+                                                               "hour":  "09",
+                                                               "rows":  941
+                                                           },
+                                                           {
+                                                               "hour":  "10",
+                                                               "rows":  215
+                                                           },
+                                                           {
+                                                               "hour":  "11",
+                                                               "rows":  249
+                                                           },
+                                                           {
+                                                               "hour":  "12",
+                                                               "rows":  187
+                                                           },
+                                                           {
+                                                               "hour":  "13",
+                                                               "rows":  126
+                                                           },
+                                                           {
+                                                               "hour":  "14",
+                                                               "rows":  519
+                                                           },
+                                                           {
+                                                               "hour":  "15",
+                                                               "rows":  234
+                                                           },
+                                                           {
+                                                               "hour":  "16",
+                                                               "rows":  326
+                                                           },
+                                                           {
+                                                               "hour":  "17",
+                                                               "rows":  324
+                                                           },
+                                                           {
+                                                               "hour":  "18",
+                                                               "rows":  277
+                                                           },
+                                                           {
+                                                               "hour":  "19",
+                                                               "rows":  143
+                                                           },
+                                                           {
+                                                               "hour":  "20",
+                                                               "rows":  163
+                                                           },
+                                                           {
+                                                               "hour":  "21",
+                                                               "rows":  221
+                                                           },
+                                                           {
+                                                               "hour":  "22",
+                                                               "rows":  320
+                                                           },
+                                                           {
+                                                               "hour":  "23",
+                                                               "rows":  265
+                                                           }
+                                                       ]
+                               },
+    "video_opened_named_classes":  {
+                                       "row_count":  9661,
+                                       "user_count":  584,
+                                       "first_timestamp":  "2026-10-06 02:06:13",
+                                       "last_timestamp":  "2026-11-30 17:31:51",
+                                       "users_active_on_multiple_dates":  386,
+                                       "median_active_dates_per_user":  2,
+                                       "consecutive_active_date_gaps":  {
+                                                                            "count":  1350,
+                                                                            "median_days":  1,
+                                                                            "one_day":  695,
+                                                                            "two_to_three_days":  286,
+                                                                            "four_to_seven_days":  202,
+                                                                            "over_seven_days":  167
+                                                                        },
+                                       "active_user_calendar_weeks":  {
+                                                                          "count":  1079,
+                                                                          "median_active_dates":  1,
+                                                                          "one_to_three_active_dates":  969,
+                                                                          "seven_active_dates":  3
+                                                                      },
+                                       "daily_unique_users":  [
+                                                                  {
+                                                                      "date":  "2026-10-06",
+                                                                      "users":  3
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-08",
+                                                                      "users":  3
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-09",
+                                                                      "users":  2
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-11",
+                                                                      "users":  1
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-12",
+                                                                      "users":  1
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-13",
+                                                                      "users":  20
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-14",
+                                                                      "users":  46
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-15",
+                                                                      "users":  25
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-16",
+                                                                      "users":  9
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-17",
+                                                                      "users":  3
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-19",
+                                                                      "users":  3
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-20",
+                                                                      "users":  3
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-21",
+                                                                      "users":  3
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-22",
+                                                                      "users":  1
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-23",
+                                                                      "users":  3
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-24",
+                                                                      "users":  1
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-25",
+                                                                      "users":  1
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-26",
+                                                                      "users":  4
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-27",
+                                                                      "users":  2
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-28",
+                                                                      "users":  3
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-29",
+                                                                      "users":  2
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-10-30",
+                                                                      "users":  2
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-01",
+                                                                      "users":  1
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-03",
+                                                                      "users":  2
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-05",
+                                                                      "users":  31
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-06",
+                                                                      "users":  26
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-07",
+                                                                      "users":  2
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-08",
+                                                                      "users":  20
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-09",
+                                                                      "users":  172
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-10",
+                                                                      "users":  184
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-11",
+                                                                      "users":  126
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-12",
+                                                                      "users":  128
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-13",
+                                                                      "users":  93
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-14",
+                                                                      "users":  75
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-15",
+                                                                      "users":  43
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-16",
+                                                                      "users":  117
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-17",
+                                                                      "users":  84
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-18",
+                                                                      "users":  50
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-19",
+                                                                      "users":  38
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-20",
+                                                                      "users":  36
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-21",
+                                                                      "users":  32
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-22",
+                                                                      "users":  43
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-23",
+                                                                      "users":  43
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-24",
+                                                                      "users":  38
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-25",
+                                                                      "users":  54
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-26",
+                                                                      "users":  38
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-27",
+                                                                      "users":  115
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-28",
+                                                                      "users":  70
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-29",
+                                                                      "users":  56
+                                                                  },
+                                                                  {
+                                                                      "date":  "2026-11-30",
+                                                                      "users":  76
+                                                                  }
+                                                              ],
+                                       "rows_by_hour_vn":  [
+                                                               {
+                                                                   "hour":  "00",
+                                                                   "rows":  488
+                                                               },
+                                                               {
+                                                                   "hour":  "01",
+                                                                   "rows":  246
+                                                               },
+                                                               {
+                                                                   "hour":  "02",
+                                                                   "rows":  81
+                                                               },
+                                                               {
+                                                                   "hour":  "03",
+                                                                   "rows":  40
+                                                               },
+                                                               {
+                                                                   "hour":  "04",
+                                                                   "rows":  8
+                                                               },
+                                                               {
+                                                                   "hour":  "05",
+                                                                   "rows":  42
+                                                               },
+                                                               {
+                                                                   "hour":  "06",
+                                                                   "rows":  68
+                                                               },
+                                                               {
+                                                                   "hour":  "07",
+                                                                   "rows":  236
+                                                               },
+                                                               {
+                                                                   "hour":  "08",
+                                                                   "rows":  629
+                                                               },
+                                                               {
+                                                                   "hour":  "09",
+                                                                   "rows":  1552
+                                                               },
+                                                               {
+                                                                   "hour":  "10",
+                                                                   "rows":  416
+                                                               },
+                                                               {
+                                                                   "hour":  "11",
+                                                                   "rows":  411
+                                                               },
+                                                               {
+                                                                   "hour":  "12",
+                                                                   "rows":  381
+                                                               },
+                                                               {
+                                                                   "hour":  "13",
+                                                                   "rows":  257
+                                                               },
+                                                               {
+                                                                   "hour":  "14",
+                                                                   "rows":  673
+                                                               },
+                                                               {
+                                                                   "hour":  "15",
+                                                                   "rows":  442
+                                                               },
+                                                               {
+                                                                   "hour":  "16",
+                                                                   "rows":  419
+                                                               },
+                                                               {
+                                                                   "hour":  "17",
+                                                                   "rows":  540
+                                                               },
+                                                               {
+                                                                   "hour":  "18",
+                                                                   "rows":  423
+                                                               },
+                                                               {
+                                                                   "hour":  "19",
+                                                                   "rows":  285
+                                                               },
+                                                               {
+                                                                   "hour":  "20",
+                                                                   "rows":  243
+                                                               },
+                                                               {
+                                                                   "hour":  "21",
+                                                                   "rows":  348
+                                                               },
+                                                               {
+                                                                   "hour":  "22",
+                                                                   "rows":  699
+                                                               },
+                                                               {
+                                                                   "hour":  "23",
+                                                                   "rows":  734
+                                                               }
+                                                           ]
+                                   },
+    "video_opened_by_course_day":  [
+                                       {
+                                           "course_day":  1,
+                                           "opens":  2534,
+                                           "users":  489,
+                                           "calendar_dates":  27,
+                                           "first_timestamp":  "2026-11-03 09:00:27",
+                                           "last_timestamp":  "2026-11-30 17:25:25"
+                                       },
+                                       {
+                                           "course_day":  2,
+                                           "opens":  1064,
+                                           "users":  211,
+                                           "calendar_dates":  25,
+                                           "first_timestamp":  "2026-11-06 10:28:51",
+                                           "last_timestamp":  "2026-11-30 15:04:34"
+                                       },
+                                       {
+                                           "course_day":  3,
+                                           "opens":  840,
+                                           "users":  169,
+                                           "calendar_dates":  20,
+                                           "first_timestamp":  "2026-11-10 07:38:37",
+                                           "last_timestamp":  "2026-11-30 16:57:48"
+                                       },
+                                       {
+                                           "course_day":  4,
+                                           "opens":  994,
+                                           "users":  247,
+                                           "calendar_dates":  45,
+                                           "first_timestamp":  "2026-10-06 02:06:13",
+                                           "last_timestamp":  "2026-11-30 17:29:40"
+                                       },
+                                       {
+                                           "course_day":  5,
+                                           "opens":  662,
+                                           "users":  163,
+                                           "calendar_dates":  30,
+                                           "first_timestamp":  "2026-10-09 00:23:26",
+                                           "last_timestamp":  "2026-11-30 14:06:41"
+                                       },
+                                       {
+                                           "course_day":  6,
+                                           "opens":  635,
+                                           "users":  113,
+                                           "calendar_dates":  18,
+                                           "first_timestamp":  "2026-11-12 15:54:38",
+                                           "last_timestamp":  "2026-11-30 14:46:20"
+                                       },
+                                       {
+                                           "course_day":  7,
+                                           "opens":  514,
+                                           "users":  107,
+                                           "calendar_dates":  29,
+                                           "first_timestamp":  "2026-10-09 00:29:38",
+                                           "last_timestamp":  "2026-11-30 03:22:53"
+                                       },
+                                       {
+                                           "course_day":  8,
+                                           "opens":  601,
+                                           "users":  119,
+                                           "calendar_dates":  16,
+                                           "first_timestamp":  "2026-11-15 17:57:26",
+                                           "last_timestamp":  "2026-11-30 13:44:40"
+                                       },
+                                       {
+                                           "course_day":  9,
+                                           "opens":  471,
+                                           "users":  96,
+                                           "calendar_dates":  21,
+                                           "first_timestamp":  "2026-10-11 21:46:02",
+                                           "last_timestamp":  "2026-11-30 17:02:39"
+                                       },
+                                       {
+                                           "course_day":  10,
+                                           "opens":  185,
+                                           "users":  52,
+                                           "calendar_dates":  17,
+                                           "first_timestamp":  "2026-10-11 21:45:29",
+                                           "last_timestamp":  "2026-11-29 09:23:38"
+                                       },
+                                       {
+                                           "course_day":  11,
+                                           "opens":  239,
+                                           "users":  54,
+                                           "calendar_dates":  13,
+                                           "first_timestamp":  "2026-11-18 23:35:26",
+                                           "last_timestamp":  "2026-11-30 14:20:47"
+                                       },
+                                       {
+                                           "course_day":  12,
+                                           "opens":  106,
+                                           "users":  37,
+                                           "calendar_dates":  10,
+                                           "first_timestamp":  "2026-11-21 00:06:24",
+                                           "last_timestamp":  "2026-11-30 10:31:55"
+                                       },
+                                       {
+                                           "course_day":  13,
+                                           "opens":  211,
+                                           "users":  57,
+                                           "calendar_dates":  11,
+                                           "first_timestamp":  "2026-11-20 23:14:51",
+                                           "last_timestamp":  "2026-11-30 16:45:27"
+                                       },
+                                       {
+                                           "course_day":  14,
+                                           "opens":  147,
+                                           "users":  41,
+                                           "calendar_dates":  6,
+                                           "first_timestamp":  "2026-11-25 22:32:06",
+                                           "last_timestamp":  "2026-11-30 14:09:21"
+                                       },
+                                       {
+                                           "course_day":  15,
+                                           "opens":  141,
+                                           "users":  61,
+                                           "calendar_dates":  6,
+                                           "first_timestamp":  "2026-11-25 22:36:29",
+                                           "last_timestamp":  "2026-11-30 17:31:51"
+                                       },
+                                       {
+                                           "course_day":  26,
+                                           "opens":  207,
+                                           "users":  40,
+                                           "calendar_dates":  11,
+                                           "first_timestamp":  "2026-10-13 17:32:27",
+                                           "last_timestamp":  "2026-11-03 09:02:29"
+                                       },
+                                       {
+                                           "course_day":  27,
+                                           "opens":  110,
+                                           "users":  25,
+                                           "calendar_dates":  10,
+                                           "first_timestamp":  "2026-10-14 18:58:50",
+                                           "last_timestamp":  "2026-11-03 09:00:16"
+                                       }
+                                   ]
+}
