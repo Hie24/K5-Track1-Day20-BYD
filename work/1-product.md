@@ -1,6 +1,6 @@
 # Chặng 1 · Hiểu sản phẩm
 
-Phần tổng hợp của **@Hie24**, thuộc [issue #2](https://github.com/Hie24/K5-Track1-Day20-BYD/issues/2). @ducminh03 bổ sung trải nghiệm riêng và soát chéo trước khi cả hai thông qua Gate 1.
+Bài tổng hợp của **@Hie24 và @ducminh03**, thuộc [issue #2](https://github.com/Hie24/K5-Track1-Day20-BYD/issues/2). Gate 1 được chốt theo xác nhận cuối cùng của @Hie24 cho nhóm và việc rà soát bài, ảnh minh chứng, bản đồ dấu vết cùng số liệu nhịp học.
 
 ## Trải nghiệm trực tiếp của @ducminh03 — bài ngày 10
 
@@ -12,9 +12,11 @@ Khi hỏi Snoop, mình nhận được hai phần hữu ích:
 - Snoop giúp mình phân biệt $0{,}78$ là một ước lượng với ngưỡng $0{,}8$, rồi hướng dẫn nhìn cả khoảng tin cậy $0{,}71$–$0{,}85$. Vì khoảng này chứa $0{,}8$, kết luận phù hợp là chưa đủ bằng chứng để nói tỷ lệ khác ngưỡng.
 - Snoop giải thích sai số chuẩn được tính từ $\sqrt{\frac{p(1-p)}{n}}$; với $p \approx 0{,}78$ và $n = 120$ thì ra khoảng $0{,}038$, sau đó nhân $1{,}96$ để lập khoảng tin cậy 95%.
 
-Tuy nhiên, khi mình hỏi nguồn gốc và điều kiện áp dụng của công thức, Snoop nói rõ rằng bài mới chỉ nêu tên công thức chứ chưa giảng kỹ từng bước, nên không tự bịa phần suy dẫn. Vì vậy câu trả lời giúp mình hiểu cách đọc kết quả và vai trò của $1{,}96$, nhưng chưa giải quyết được câu hỏi sâu hơn: công thức xuất phát từ xấp xỉ phân phối nào và vì sao dùng được trong trường hợp này. Mình cần quay lại phần bài giảng hoặc hỏi giảng viên để hoàn tất chỗ đó.
+Tuy nhiên, khi mình hỏi nguồn gốc và điều kiện áp dụng của công thức, Snoop cho biết bài mới chỉ nêu tên công thức chứ chưa giảng kỹ từng bước. Ở lượt hỏi về điều kiện áp dụng, Snoop chưa trả lời chắc được. Vì vậy câu trả lời giúp mình hiểu cách đọc kết quả và vai trò của $1{,}96$, nhưng chưa giải quyết được câu hỏi sâu hơn: công thức xuất phát từ xấp xỉ phân phối nào và vì sao dùng được trong trường hợp này. Mình cần quay lại phần bài giảng hoặc hỏi giảng viên để hoàn tất chỗ đó.
 
 Ba ảnh dưới là bằng chứng cho riêng trao đổi Snoop của mình; chúng không được dùng để khẳng định các bước khác trong checklist Gate 1 như thời lượng xem video, trả lời quiz, tương tác bạn học AI hay Sổ hiểu bài.
+
+**Xác nhận hoàn tất Gate 1:** nhóm đã xác nhận hoàn thành các bước trải nghiệm theo Bước 1 của đề. Trạng thái này dựa trên xác nhận cuối cùng của @Hie24 cho nhóm, không suy ra từ ba ảnh Snoop.
 
 ### Câu hỏi Snoop và câu trả lời của @ducminh03
 
@@ -85,7 +87,7 @@ Trong bảng dưới, “core value event” là bằng chứng mong muốn khi 
 
 ## Kết luận nhịp (Bước 3)
 
-> Với người học Preclass, việc chuẩn bị một ý chính có thể diễn ra theo từng đợt học hoặc ôn nội dung, không nhất thiết mỗi ngày. Dữ liệu hiện tại gợi ý nên dùng **cửa sổ 7 ngày** làm nhịp đo tạm thời, kèm số ngày có hoạt động trong tuần; chưa đủ cơ sở khẳng định lịch học cố định của từng lớp. DAU vẫn có thể theo dõi vận hành, nhưng chưa nên dùng việc quay lại hàng ngày làm tiêu chuẩn thành công của người học.
+> Với người học Preclass, việc chuẩn bị một ý chính có thể diễn ra theo từng đợt học hoặc ôn nội dung, không nhất thiết mỗi ngày. Nhóm chốt dùng **cửa sổ 7 ngày** làm nhịp đo tạm thời dựa trên dữ liệu hiện tại, kèm số ngày có hoạt động trong tuần; chưa đủ cơ sở khẳng định lịch học cố định của từng lớp. DAU vẫn có thể theo dõi vận hành, nhưng chưa nên dùng việc quay lại hàng ngày làm tiêu chuẩn thành công của người học.
 
 ### Phạm vi và cách tính để kiểm chứng
 
@@ -106,7 +108,7 @@ Trong bảng dưới, “core value event” là bằng chứng mong muốn khi 
 
 **Kiểm độ nhạy đơn giản:** nếu giữ toàn bộ tài khoản có event trong 02, có **611 người**, **1.396** khoảng quay lại, trung vị vẫn **2 ngày**; **1.043/1.149 người–tuần (90,8%)** có 1–3 ngày hoạt động. Kết luận thăm dò không đổi ở so sánh này. Việc lọc sâu test/UAT và cửa sổ đủ theo dõi vẫn phải làm ở Chặng 2.
 
-**Quyết định chuyển sang Chặng 2:** đề xuất so engagement theo cửa sổ tuần; thiết kế retention theo các cửa sổ 7 ngày tính từ một mốc bắt đầu được định nghĩa rõ ở issue #5, cùng hành vi quay lại có giá trị và cohort đủ thời gian quan sát. Tuần lịch dùng khám phá ở đây khác với cửa sổ tuần theo mốc cá nhân; không lấy các tỷ lệ trên làm retention. Nếu sau này có lịch lớp, kiểm lại nhịp theo buổi học.
+**Quyết định chuyển sang Chặng 2:** nhóm chốt so engagement theo cửa sổ tuần; thiết kế retention theo các cửa sổ 7 ngày tính từ một mốc bắt đầu được định nghĩa rõ ở issue #5, cùng hành vi quay lại có giá trị và cohort đủ thời gian quan sát. Tuần lịch dùng khám phá ở đây khác với cửa sổ tuần theo mốc cá nhân; không lấy các tỷ lệ trên làm retention. Nếu sau này có lịch lớp, kiểm lại nhịp theo buổi học.
 
 ### Tái lập số liệu
 
@@ -131,5 +133,5 @@ Script chỉ đọc 01/02/04 và ghi [bằng chứng tổng hợp](./1-product-c
 - [x] Nhịp đề xuất có số liệu, phạm vi, mẫu số, hạn chế và script tái lập.
 - [x] @Hie24 xác nhận dùng thử và ba nội dung Day 1–3 đã học; đã đính kèm ảnh Snoop, Sổ hiểu bài và tương tác Naveen.
 - [x] @Hie24 xác nhận nhận xét về Snoop trong bài đúng trải nghiệm của mình.
-- [ ] @ducminh03 bổ sung trải nghiệm của mình và soát bản tổng hợp.
-- [ ] Cả hai xác nhận core action/nhịp, cập nhật quyết định của nhóm vào AI Support Log rồi mới thông qua Gate 1.
+- [x] Đã bổ sung trải nghiệm @ducminh03 và rà soát bản tổng hợp theo xác nhận cuối cùng của @Hie24 cho nhóm.
+- [x] Chốt core action hướng tới tự giải thích/vận dụng đúng và nhịp đo tạm thời 7 ngày theo xác nhận, ủy quyền của @Hie24; đã cập nhật AI Support Log và thông qua Gate 1.
