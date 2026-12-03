@@ -4,14 +4,14 @@ Phần tổng hợp của **@Hie24**, thuộc [issue #2](https://github.com/Hie2
 
 ## Trải nghiệm trực tiếp của @Hie24
 
-@Hie24 xác nhận đã xem hơn 3 phút, có câu hỏi xuất hiện, đã hỏi AI Tutor và đã dùng các tính năng đề yêu cầu. Đối chiếu 9 ảnh nguồn trong `Img/`, chụp ngày **03/12/2026**, có các bằng chứng dưới đây. Tên module/ngày học đầy đủ không hiện trong ảnh; chỉ ghi chủ đề và mốc phần nhìn thấy, không tự đặt tên module.
+@Hie24 xác nhận đã xem hơn 3 phút, có câu hỏi xuất hiện, đã hỏi AI Tutor và đã dùng các tính năng đề yêu cầu. Đối chiếu 9 ảnh nguồn trong `Img/`, chụp ngày **03/12/2026**, có các bằng chứng dưới đây. Người học đã xác nhận ba nội dung đã học: **Day 1 AI & LLM Foundation**, **Day 2 Xác định bài toán cho AI**, **Day 3 Prompt Engineering & Tool Calling**; đồng thời xác nhận nhận xét về Snoop trong bài đúng trải nghiệm của mình. Tên ngày học lấy từ xác nhận này; mốc Phần 1, 2, 3, 6 là vị trí Snoop dẫn trong ảnh, không tự đồng nhất với Day 1, 2, 3.
 
 | Nội dung cần ghi nhận | Bằng chứng/nhận xét của @Hie24 |
 |---|---|
-| Nội dung học, ngày trải nghiệm, thời lượng | Ngày 03/12/2026; người học xác nhận xem >3 phút. Ảnh hỏi đáp liên quan prompt, system prompt, tham số sinh, Eval Plan và agent ReAct; Snoop dẫn tới Phần 1, 2, 3, 6. Chưa xác nhận tên module/ngày học chính xác. |
+| Nội dung học, ngày trải nghiệm, thời lượng | Đã học **Day 1 AI & LLM Foundation**, **Day 2 Xác định bài toán cho AI**, **Day 3 Prompt Engineering & Tool Calling** theo xác nhận của @Hie24. Ảnh trải nghiệm chụp ngày 03/12/2026; người học xác nhận đã xem >3 phút. Ảnh hỏi đáp liên quan prompt, system prompt, tham số sinh, Eval Plan và agent ReAct; Snoop dẫn tới Phần 1, 2, 3, 6. |
 | Câu hỏi bật lên | Người học xác nhận có câu hỏi, đã dùng AI Tutor và các chức năng yêu cầu. Ảnh hiện có không ghi đầy đủ đề quiz/lựa chọn/đáp án đúng, nên không báo đã trả lời đúng hay số điểm. |
 | Tự hỏi Snoop | Hỏi “@Snoop prompt dài có tốt không”. Snoop phân biệt độ cụ thể với độ dài, giải thích chữ thừa tăng chi phí/độ trễ và gợi ý bắt đầu từ Task/Format. Ảnh dưới giữ nguyên câu hỏi và câu trả lời. |
-| Giá trị và giới hạn của câu trả lời | Nhận xét từ nội dung: câu trả lời giúp làm rõ tiêu chí cải thiện prompt là nhiệm vụ/đầu ra và thông tin cần thiết, thay vì thêm chữ. Có ví dụ và mốc để quay lại bài. Chưa có lượt người học tự giải thích/vận dụng sau câu trả lời trong ảnh, nên chưa thể kết luận đã hiểu vững. Người học duyệt nhận xét này khi soát bài. |
+| Giá trị và giới hạn của câu trả lời | @Hie24 xác nhận nhận xét sau đúng trải nghiệm: câu trả lời giúp làm rõ tiêu chí cải thiện prompt là nhiệm vụ/đầu ra và thông tin cần thiết, thay vì thêm chữ; có ví dụ và mốc để quay lại bài. Ảnh chưa thể hiện lượt người học tự giải thích/vận dụng sau câu trả lời, nên xác nhận cảm nhận hữu ích chưa đủ chứng minh đã hiểu vững. |
 | Tương tác bạn học AI | Có ảnh gọi Naveen hỏi về model; Naveen hỏi ngược cách so hai model khi prompt giống nhau. Ảnh nguồn 16:16 còn thể hiện người học trả lời Ducky về suy luận và hành động trong vòng lặp; Snoop phản hồi rằng cần bổ sung trí nhớ. Chỉ tóm tắt, không chép dài lời học viên. |
 | Sổ hiểu bài | Ảnh hiển thị sổ `1/4`. Người học viết: “đủ context và đưa ra yêu cầu cụ thể cho Agent trong prompt”. Snoop ghi ý đúng, đồng thời nhắc còn thiếu phần trả lời việc viết dài có cần thiết không, và gợi ý thông tin cụ thể cần bổ sung. |
 | Hỏi từ gợi ý slide | Ảnh nguồn có mẫu hỏi được tự điền về system prompt và lỗi ReAct; người học xác nhận đã dùng các chức năng. Mẫu câu phù hợp thao tác bấm hỏi, nhưng chỉ từ chữ chat không thể chứng minh người học tự gõ, dán hay bấm nút; cần xác nhận thao tác thay vì suy mức chủ động. |
@@ -20,7 +20,7 @@ Phần tổng hợp của **@Hie24**, thuộc [issue #2](https://github.com/Hie2
 
 ![Câu hỏi của Hie24 về prompt dài và câu trả lời Snoop](./img/hie24-snoop-prompt.png)
 
-**Nhận xét:** câu trả lời đi đúng thắc mắc, nêu vì sao độ dài chưa bảo đảm chất lượng và đưa cách làm cụ thể. Đây là bằng chứng AI có khả năng hỗ trợ giải thích; chưa là bằng chứng người học đạt kết quả sau khi đọc.
+**Nhận xét đã được @Hie24 xác nhận đúng trải nghiệm:** câu trả lời đi đúng thắc mắc, nêu vì sao độ dài chưa bảo đảm chất lượng và đưa cách làm cụ thể. Đây là bằng chứng AI có khả năng hỗ trợ giải thích; chưa là bằng chứng người học đạt kết quả sau khi đọc.
 
 ### Ảnh Sổ hiểu bài và tương tác Naveen
 
@@ -109,6 +109,7 @@ Script chỉ đọc 01/02/04 và ghi [bằng chứng tổng hợp](./1-product-c
 - [x] Bản đồ 11 thao tác; ghi rõ dữ liệu không có trả lời quiz, xác nhận hiểu và lịch lớp.
 - [x] Core job và Core Action Card đủ cả sản phẩm + 3 tính năng; có tiêu chí xong và phân biệt giá trị với output.
 - [x] Nhịp đề xuất có số liệu, phạm vi, mẫu số, hạn chế và script tái lập.
-- [x] @Hie24 xác nhận dùng thử; đã đính kèm ảnh Snoop, Sổ hiểu bài và tương tác Naveen; ghi rõ chi tiết nào chưa được ảnh xác nhận.
+- [x] @Hie24 xác nhận dùng thử và ba nội dung Day 1–3 đã học; đã đính kèm ảnh Snoop, Sổ hiểu bài và tương tác Naveen.
+- [x] @Hie24 xác nhận nhận xét về Snoop trong bài đúng trải nghiệm của mình.
 - [ ] @ducminh03 bổ sung trải nghiệm của mình và soát bản tổng hợp.
 - [ ] Cả hai xác nhận core action/nhịp, cập nhật quyết định của nhóm vào AI Support Log rồi mới thông qua Gate 1.
