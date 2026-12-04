@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preclass · Product Metrics</title>
+  <style>
+    :root { --ink:#17221d; --muted:#66736d; --paper:#f3f1eb; --panel:#fffdf8; --line:#d8d5ca; --green:#1e6b50; --blue:#3d6689; --orange:#c86f32; --red:#9e4d43; }
+    * { box-sizing:border-box; } body { margin:0; background:var(--paper); color:var(--ink); font-family:"Segoe UI",sans-serif; }
+    main { width:1180px; margin:0 auto; padding:24px 28px 30px; }
+    header { display:flex; justify-content:space-between; align-items:end; border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:14px; }
+    h1 { margin:0; font-size:28px; letter-spacing:0; } h2 { margin:0 0 10px; font-size:16px; } h3 { margin:0 0 5px; font-size:13px; }
+    .period { color:var(--muted); font-size:12px; }
+    .kpis { display:grid; grid-template-columns:repeat(6,1fr); gap:8px; } .kpi { background:var(--panel); border:1px solid var(--line); padding:10px; min-height:112px; }
+    .kpi strong { display:block; color:var(--green); font-size:26px; line-height:1.05; } .kpi label { display:block; font-size:12px; font-weight:700; margin-top:6px; }
+    .kpi p { margin:5px 0 0; color:var(--muted); font-size:10px; line-height:1.35; }
+    section { margin-top:14px; } .features { display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:10px; }
+    .feature { background:var(--panel); border:1px solid var(--line); padding:12px; min-height:225px; }
+    .feature p { margin:5px 0 9px; color:var(--muted); font-size:11px; }
+    .bars { display:grid; gap:7px; } .barrow { display:grid; grid-template-columns:82px 1fr 36px; align-items:center; gap:6px; font-size:10px; }
+    .track { height:14px; background:#e5e2d8; } .fill { height:100%; background:var(--green); } .fill.blue { background:var(--blue); } .fill.orange { background:var(--orange); }
+    .buckets { height:125px; display:flex; align-items:end; gap:5px; border-bottom:1px solid var(--line); } .bucket { flex:1; background:#789487; position:relative; }
+    .bucket span { position:absolute; width:100%; text-align:center; bottom:-18px; font-size:9px; }
+    .segment { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; } .seg { border:1px solid var(--line); background:var(--panel); padding:10px; }
+    .seg strong { font-size:20px; color:var(--green); } .seg p { margin:5px 0; font-size:10px; color:var(--muted); }
+    .insights { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; } .insight { border-left:3px solid var(--orange); background:var(--panel); padding:8px 10px; font-size:10px; line-height:1.45; }
+  </style>
+</head>
+<body>
+<main>
+  <header><div><h1>Preclass · Product Metrics</h1><div class="period">Cửa sổ chính 07/10–30/11/2026 · đã loại dev/labcoach-k3</div></div><div class="period">Tổng tài khoản sau lọc: 2.089 · hoạt động: 595</div></header>
+  <section><h2>A · Tổng quan</h2><div class="kpis">
+    <div class="kpi"><strong>595</strong><label>Người hoạt động</label><p>Ít nhất một dấu vết khởi xướng trong cửa sổ 02/04/05/07/08.</p></div>
+    <div class="kpi"><strong>42,34%</strong><label>Xem đủ ≥80%</label><p>2.096/4.950 cặp người–video có độ dài.</p></div>
+    <div class="kpi"><strong>208</strong><label>Người dùng AI</label><p>9,9564% trên 2.089 tài khoản; mẫu chat bất kỳ.</p></div>
+    <div class="kpi"><strong>167</strong><label>Tin tự viết substantive</label><p>28,0672% trong 595 người hoạt động; chưa tính bấm nút/chào.</p></div>
+    <div class="kpi"><strong>31,50%</strong><label>Retention cửa sổ 7 ngày</label><p>155/492 người đủ quan sát tới ngày 14.</p></div>
+    <div class="kpi"><strong>18</strong><label>North Star</label><p>Người có ý được nhận xét, 24–30/11; trước đó 7 người.</p></div>
+  </div></section>
+  <section><h2>B · Theo tính năng</h2><div class="features">
+    <div class="feature"><h3>Video · phần chưa xem hết</h3><p>Hợp nhất đoạn phát, loại trùng, clip theo độ dài. 80% là ngưỡng chọn.</p><div class="bars">
+      <div class="barrow"><b>0–20%</b><div class="track"><div class="fill" style="width:53%"></div></div><span>2627</span></div>
+      <div class="barrow"><b>20–60%</b><div class="track"><div class="fill" style="width:44%"></div></div><span>2197</span></div>
+      <div class="barrow"><b>60–80%</b><div class="track"><div class="fill blue" style="width:43%"></div></div><span>2145</span></div>
+      <div class="barrow"><b>≥80%</b><div class="track"><div class="fill orange" style="width:42%"></div></div><span>2096</span></div>
+    </div></div>
+    <div class="feature"><h3>Trợ giảng AI · mức chủ động trên mẫu 300</h3><p>Bộ A: phân phối trên mẫu model, không phải toàn bộ log.</p><div class="buckets">
+      <div class="bucket" style="height:28%"><span>bấm 84</span></div><div class="bucket" style="height:32%"><span>tự hỏi 97</span></div><div class="bucket" style="height:15%"><span>đào sâu 45</span></div><div class="bucket" style="height:10%"><span>kiến tạo 19</span></div>
+    </div></div>
+    <div class="feature"><h3>Sổ hiểu bài · sau ra mắt</h3><p>Viết ≥1 ý gần giá trị hơn mở tab. 17/11–30/11.</p><div class="bars">
+      <div class="barrow"><b>Mở sổ</b><div class="track"><div class="fill blue" style="width:36%"></div></div><span>115</span></div>
+      <div class="barrow"><b>Viết</b><div class="track"><div class="fill" style="width:23%"></div></div><span>26</span></div>
+      <div class="barrow"><b>Nhận xét</b><div class="track"><div class="fill orange" style="width:22%"></div></div><span>25</span></div>
+      <div class="barrow"><b>Viết lại ≥2</b><div class="track"><div class="fill" style="width:13%"></div></div><span>15</span></div>
+    </div></div>
+  </div></section>
+  <section><h2>C · Phân nhóm người dùng</h2><div class="segment">
+    <div class="seg"><strong>314 · 52,77%</strong><h3>Ghé qua</h3><p>&lt;3 ngày hoạt động</p><p>121/1.183 cặp xem đủ 80%</p></div>
+    <div class="seg"><strong>195 · 32,77%</strong><h3>Đều đặn</h3><p>≥3 ngày, chưa đủ AI/sổ chủ động</p><p>951/2.092 cặp xem đủ 80%</p></div>
+    <div class="seg"><strong>86 · 14,45%</strong><h3>Chủ động</h3><p>≥3 ngày + ≥3 tin tự viết hoặc ≥1 ý sổ</p><p>1.024/1.675 cặp xem đủ 80%</p></div>
+  </div></section>
+  <section><h2>Ba insight</h2><div class="insights">
+    <div class="insight"><b>1.</b> Nhóm chủ động xem đủ 61,13% cặp video, cao hơn đều đặn 45,46% và ghé qua 10,23%; chưa kết luận nhân quả.</div>
+    <div class="insight"><b>2.</b> Tin tự viết đi cùng hoàn thành video 55,37% cặp (1.346/2.431) so 29,77% người không tự viết (750/2.519).</div>
+    <div class="insight"><b>3.</b> North Star tăng 7→18 người trong tuần cuối. Đây là proxy; thiếu quiz/lịch lớp để kết luận hiểu trước buổi học.</div>
+  </div></section>
+</main>
+</body>
+</html>

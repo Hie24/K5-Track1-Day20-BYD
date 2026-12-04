@@ -1,0 +1,1122 @@
+{
+  "rules": {
+    "version": "1.0",
+    "decided_before_calculation": "2026-12-04",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "window_start": "2026-10-07 00:00:00",
+    "window_end_exclusive": "2026-12-01 00:00:00",
+    "notebook_start": "2026-11-17 00:00:00",
+    "excluded_groups": [
+      "dev",
+      "labcoach-k3"
+    ],
+    "unknown_group": "retain unless specific evidence; sensitivity also excludes unknown group",
+    "video_unit": "one learner x video in the analysis window",
+    "video_complete_coverage": 0.8,
+    "video_unknown_duration": "exclude from completion denominator; report count separately",
+    "video_intervals": "clip to [0,duration], union overlaps across events; do not count empty flush as watch time",
+    "active": "union of learner-initiated 02 events except logout, 04 video_opened, 05 learner messages, 07 create/update, 08 events except automatic reminder shown; exclude 06 automatic AI exposure",
+    "activation": "first pair that reaches 80% within 7 days of first observed learning action, new-observed cohort only, adequate follow-up",
+    "retention": "from first observed learning action, qualifying learning action in days 7-13; restrict denominator to learners observed early enough",
+    "return_action": "video_opened, non-button substantive chat, written notebook entry or explicit notebook review/listen/click",
+    "north_star": "distinct learners with at least one written notebook idea receiving feedback in final complete 7-day window; proxy of value, not independent understanding score",
+    "segments": "active>=3 dates and (>=3 authored chat messages or >=1 nonempty notebook entry): pro; otherwise >=3 dates: regular; remainder: occasional",
+    "samples": {
+      "codebook_B": 50,
+      "model": 300,
+      "video_audit": 10,
+      "seed": 20261204
+    },
+    "privacy": "raw text slices stay in sibling .lab-private; publish only counts, IDs/labels and short paraphrases",
+    "human_checks": "AI independent trace audit and AI-assisted pro reviews must not be reported as human manual work"
+  },
+  "quality": {
+    "row_counts": {
+      "01": 2115,
+      "02": 5560,
+      "03": 130,
+      "04": 47673,
+      "05": 2213,
+      "06": 16577,
+      "07": 104,
+      "08": 764
+    },
+    "exact_duplicate_rows": {
+      "01": 0,
+      "02": 4,
+      "03": 0,
+      "04": 78,
+      "05": 0,
+      "06": 4,
+      "07": 0,
+      "08": 1
+    },
+    "missing_video_durations": 6,
+    "unknown_learner_ids": [],
+    "unknown_video_ids": [],
+    "empty_flush_rows_main": 16541,
+    "invalid_intervals_main": 0,
+    "clipped_intervals_main": 0,
+    "pairs_without_duration": 31,
+    "pairs_raw_watch_over_100pct": 949,
+    "ended_below80": 90,
+    "complete80_without_ended": 205
+  },
+  "source_hashes": {
+    "01_learners.csv": "c051d2bd5631944ec073d55fdb2e62daa8bb9fa3004f36a98dccd63d32d1235c",
+    "02_app_sessions.csv": "4f1cae7c6caabd473d14c4da3169d3e99e54e6a8c633498c8144f48b444fae1f",
+    "03_videos.csv": "56dfe56b4767fc365818a81ffa25729cbf70af5182e61ddf8258d116c018e378",
+    "04_video_events.csv": "a3088f1c89fc0016be446149955050193ebad7184efc726d4fa2c0e684e556e1",
+    "05_tutor_chat.csv": "4ae6c39f46135d07133199037b8ba9537bc1d9bdb81c6ca0ce834ec29d46d6a7",
+    "06_ai_classmate_messages.csv": "a797825376001ff7b9bd3c86d054b1cfb9eade7633a861b340bec36db3f3057c",
+    "07_notebook_entries.csv": "dbc46aecfad14666874f6e215baae60e8520c6e04f4d0362f3767b4bb79436c3",
+    "08_notebook_events.csv": "1c5df3999894eb1b7ed3c66a061679cbe10e816e657ebe4a762281574e788162"
+  },
+  "cohort": {
+    "all_accounts": 2115,
+    "kept_accounts": 2089,
+    "excluded_accounts": 26,
+    "active": 595,
+    "inactive_accounts": 1494,
+    "post_launch_active": 316
+  },
+  "group_audit": [
+    {
+      "group": "(không ghi)",
+      "accounts": 53,
+      "active": 7,
+      "chat_messages": 20,
+      "authored_messages": 12,
+      "video_opens": 51,
+      "system_probing_messages": 0,
+      "excluded": false
+    },
+    {
+      "group": "2A",
+      "accounts": 148,
+      "active": 0,
+      "chat_messages": 0,
+      "authored_messages": 0,
+      "video_opens": 0,
+      "system_probing_messages": 0,
+      "excluded": false
+    },
+    {
+      "group": "2B",
+      "accounts": 148,
+      "active": 0,
+      "chat_messages": 0,
+      "authored_messages": 0,
+      "video_opens": 0,
+      "system_probing_messages": 0,
+      "excluded": false
+    },
+    {
+      "group": "3A",
+      "accounts": 329,
+      "active": 44,
+      "chat_messages": 24,
+      "authored_messages": 16,
+      "video_opens": 355,
+      "system_probing_messages": 0,
+      "excluded": false
+    },
+    {
+      "group": "3B",
+      "accounts": 328,
+      "active": 40,
+      "chat_messages": 25,
+      "authored_messages": 23,
+      "video_opens": 257,
+      "system_probing_messages": 0,
+      "excluded": false
+    },
+    {
+      "group": "AI20K Level 2",
+      "accounts": 362,
+      "active": 17,
+      "chat_messages": 2,
+      "authored_messages": 2,
+      "video_opens": 127,
+      "system_probing_messages": 0,
+      "excluded": false
+    },
+    {
+      "group": "AI20K Level 3-4",
+      "accounts": 721,
+      "active": 487,
+      "chat_messages": 1585,
+      "authored_messages": 1033,
+      "video_opens": 8916,
+      "system_probing_messages": 23,
+      "excluded": false
+    },
+    {
+      "group": "dev",
+      "accounts": 5,
+      "active": 3,
+      "chat_messages": 73,
+      "authored_messages": 37,
+      "video_opens": 370,
+      "system_probing_messages": 0,
+      "excluded": true
+    },
+    {
+      "group": "labcoach-k3",
+      "accounts": 21,
+      "active": 0,
+      "chat_messages": 0,
+      "authored_messages": 0,
+      "video_opens": 0,
+      "system_probing_messages": 0,
+      "excluded": true
+    }
+  ],
+  "N1": {
+    "unfiltered": {
+      "accounts": 2115,
+      "active": 598,
+      "chat_users": 210,
+      "chat_messages": 1729,
+      "authored_users": 169
+    },
+    "exclude_dev_coach": {
+      "accounts": 2089,
+      "active": 595,
+      "chat_users": 208,
+      "chat_messages": 1656,
+      "authored_users": 167
+    },
+    "named_classes_only": {
+      "accounts": 2036,
+      "active": 588,
+      "chat_users": 205,
+      "chat_messages": 1636,
+      "authored_users": 165
+    }
+  },
+  "N2": {
+    "main_union_oct7": 595,
+    "sessions_only_oct7": 595,
+    "all_sources_post_launch": 316,
+    "union_all_observed_dates": 683,
+    "chat_only_no_app_session": 0
+  },
+  "N3": {
+    "known_pairs": 4950,
+    "all_pairs": 4981,
+    "complete80_pairs": 2096,
+    "ended_pairs": 1981,
+    "complete80_users": 209,
+    "ended_users": 212,
+    "viewers_known_duration": 590,
+    "opens": 9706
+  },
+  "N4": {
+    "openers": 115,
+    "writers": 26,
+    "post_active": 316,
+    "all_kept_accounts": 2089,
+    "main_active": 595,
+    "feedback_users": 25,
+    "repeat_feedback_users": 15,
+    "written_ideas": 102,
+    "writers_and_openers": 26,
+    "writers_without_open_event": 0
+  },
+  "N5": {
+    "at_least_2_session_started": 330,
+    "at_least_2_active_dates": 397,
+    "denominator_active": 595
+  },
+  "activation": {
+    "eligible": 513,
+    "activated": 168,
+    "pct": 32.7485,
+    "left_censored_known_before_window": 98
+  },
+  "retention": {
+    "eligible": 492,
+    "retained": 155,
+    "pct": 31.5041
+  },
+  "ai": {
+    "users_any": 208,
+    "users_authored": 167,
+    "messages": 1656,
+    "authored_messages": 1086,
+    "button_messages": 525,
+    "greeting_messages": 45,
+    "latency_observations": 1656,
+    "latency_p50_ms": 2436.0,
+    "latency_p95_ms": 5558.5,
+    "hour_counts": {
+      "00": 67,
+      "01": 43,
+      "02": 3,
+      "04": 2,
+      "05": 7,
+      "06": 9,
+      "07": 8,
+      "08": 45,
+      "09": 137,
+      "10": 103,
+      "11": 69,
+      "12": 57,
+      "13": 50,
+      "14": 69,
+      "15": 32,
+      "16": 26,
+      "17": 75,
+      "18": 51,
+      "19": 31,
+      "20": 14,
+      "21": 17,
+      "22": 98,
+      "23": 73
+    },
+    "position_bins": [
+      {
+        "course_day": 1,
+        "position_start_seconds": 0,
+        "messages": 85
+      },
+      {
+        "course_day": 1,
+        "position_start_seconds": 60,
+        "messages": 36
+      },
+      {
+        "course_day": 1,
+        "position_start_seconds": 120,
+        "messages": 35
+      },
+      {
+        "course_day": 1,
+        "position_start_seconds": 180,
+        "messages": 44
+      },
+      {
+        "course_day": 1,
+        "position_start_seconds": 240,
+        "messages": 10
+      },
+      {
+        "course_day": 1,
+        "position_start_seconds": 300,
+        "messages": 32
+      },
+      {
+        "course_day": 1,
+        "position_start_seconds": 360,
+        "messages": 13
+      },
+      {
+        "course_day": 2,
+        "position_start_seconds": 0,
+        "messages": 25
+      },
+      {
+        "course_day": 2,
+        "position_start_seconds": 60,
+        "messages": 2
+      },
+      {
+        "course_day": 2,
+        "position_start_seconds": 120,
+        "messages": 18
+      },
+      {
+        "course_day": 2,
+        "position_start_seconds": 180,
+        "messages": 8
+      },
+      {
+        "course_day": 2,
+        "position_start_seconds": 240,
+        "messages": 12
+      },
+      {
+        "course_day": 2,
+        "position_start_seconds": 300,
+        "messages": 13
+      },
+      {
+        "course_day": 3,
+        "position_start_seconds": 0,
+        "messages": 20
+      },
+      {
+        "course_day": 3,
+        "position_start_seconds": 60,
+        "messages": 15
+      },
+      {
+        "course_day": 3,
+        "position_start_seconds": 120,
+        "messages": 28
+      },
+      {
+        "course_day": 3,
+        "position_start_seconds": 180,
+        "messages": 17
+      },
+      {
+        "course_day": 4,
+        "position_start_seconds": 0,
+        "messages": 38
+      },
+      {
+        "course_day": 4,
+        "position_start_seconds": 60,
+        "messages": 17
+      },
+      {
+        "course_day": 4,
+        "position_start_seconds": 120,
+        "messages": 12
+      },
+      {
+        "course_day": 4,
+        "position_start_seconds": 180,
+        "messages": 30
+      },
+      {
+        "course_day": 5,
+        "position_start_seconds": 0,
+        "messages": 10
+      },
+      {
+        "course_day": 5,
+        "position_start_seconds": 60,
+        "messages": 7
+      },
+      {
+        "course_day": 5,
+        "position_start_seconds": 120,
+        "messages": 7
+      },
+      {
+        "course_day": 5,
+        "position_start_seconds": 180,
+        "messages": 5
+      },
+      {
+        "course_day": 5,
+        "position_start_seconds": 240,
+        "messages": 7
+      },
+      {
+        "course_day": 6,
+        "position_start_seconds": 0,
+        "messages": 14
+      },
+      {
+        "course_day": 6,
+        "position_start_seconds": 60,
+        "messages": 4
+      },
+      {
+        "course_day": 6,
+        "position_start_seconds": 120,
+        "messages": 1
+      },
+      {
+        "course_day": 6,
+        "position_start_seconds": 180,
+        "messages": 4
+      },
+      {
+        "course_day": 6,
+        "position_start_seconds": 240,
+        "messages": 3
+      },
+      {
+        "course_day": 6,
+        "position_start_seconds": 300,
+        "messages": 3
+      },
+      {
+        "course_day": 7,
+        "position_start_seconds": 0,
+        "messages": 17
+      },
+      {
+        "course_day": 7,
+        "position_start_seconds": 60,
+        "messages": 2
+      },
+      {
+        "course_day": 7,
+        "position_start_seconds": 120,
+        "messages": 5
+      },
+      {
+        "course_day": 7,
+        "position_start_seconds": 180,
+        "messages": 1
+      },
+      {
+        "course_day": 7,
+        "position_start_seconds": 240,
+        "messages": 10
+      },
+      {
+        "course_day": 8,
+        "position_start_seconds": 0,
+        "messages": 11
+      },
+      {
+        "course_day": 8,
+        "position_start_seconds": 60,
+        "messages": 6
+      },
+      {
+        "course_day": 8,
+        "position_start_seconds": 120,
+        "messages": 7
+      },
+      {
+        "course_day": 8,
+        "position_start_seconds": 180,
+        "messages": 9
+      },
+      {
+        "course_day": 8,
+        "position_start_seconds": 240,
+        "messages": 3
+      },
+      {
+        "course_day": 9,
+        "position_start_seconds": 0,
+        "messages": 15
+      },
+      {
+        "course_day": 9,
+        "position_start_seconds": 60,
+        "messages": 8
+      },
+      {
+        "course_day": 9,
+        "position_start_seconds": 120,
+        "messages": 6
+      },
+      {
+        "course_day": 9,
+        "position_start_seconds": 180,
+        "messages": 19
+      },
+      {
+        "course_day": 9,
+        "position_start_seconds": 240,
+        "messages": 4
+      },
+      {
+        "course_day": 10,
+        "position_start_seconds": 0,
+        "messages": 1
+      },
+      {
+        "course_day": 10,
+        "position_start_seconds": 60,
+        "messages": 1
+      },
+      {
+        "course_day": 10,
+        "position_start_seconds": 120,
+        "messages": 1
+      },
+      {
+        "course_day": 11,
+        "position_start_seconds": 0,
+        "messages": 2
+      },
+      {
+        "course_day": 11,
+        "position_start_seconds": 120,
+        "messages": 1
+      },
+      {
+        "course_day": 11,
+        "position_start_seconds": 180,
+        "messages": 4
+      },
+      {
+        "course_day": 12,
+        "position_start_seconds": 0,
+        "messages": 1
+      },
+      {
+        "course_day": 13,
+        "position_start_seconds": 0,
+        "messages": 4
+      },
+      {
+        "course_day": 13,
+        "position_start_seconds": 60,
+        "messages": 8
+      },
+      {
+        "course_day": 13,
+        "position_start_seconds": 180,
+        "messages": 1
+      },
+      {
+        "course_day": 13,
+        "position_start_seconds": 240,
+        "messages": 4
+      },
+      {
+        "course_day": 14,
+        "position_start_seconds": 0,
+        "messages": 12
+      },
+      {
+        "course_day": 14,
+        "position_start_seconds": 60,
+        "messages": 6
+      },
+      {
+        "course_day": 14,
+        "position_start_seconds": 120,
+        "messages": 18
+      },
+      {
+        "course_day": 14,
+        "position_start_seconds": 180,
+        "messages": 10
+      },
+      {
+        "course_day": 14,
+        "position_start_seconds": 240,
+        "messages": 7
+      },
+      {
+        "course_day": 15,
+        "position_start_seconds": 0,
+        "messages": 6
+      },
+      {
+        "course_day": 15,
+        "position_start_seconds": 60,
+        "messages": 1
+      },
+      {
+        "course_day": 15,
+        "position_start_seconds": 120,
+        "messages": 1
+      },
+      {
+        "course_day": 15,
+        "position_start_seconds": 180,
+        "messages": 1
+      },
+      {
+        "course_day": 26,
+        "position_start_seconds": 0,
+        "messages": 5
+      },
+      {
+        "course_day": 26,
+        "position_start_seconds": 60,
+        "messages": 4
+      },
+      {
+        "course_day": 26,
+        "position_start_seconds": 120,
+        "messages": 21
+      },
+      {
+        "course_day": 26,
+        "position_start_seconds": 240,
+        "messages": 2
+      },
+      {
+        "course_day": 26,
+        "position_start_seconds": 480,
+        "messages": 3
+      }
+    ]
+  },
+  "video_coverage_bins": [
+    {
+      "coverage_at_least": 0,
+      "pairs": 4950
+    },
+    {
+      "coverage_at_least": 0.1,
+      "pairs": 2627
+    },
+    {
+      "coverage_at_least": 0.2,
+      "pairs": 2488
+    },
+    {
+      "coverage_at_least": 0.3,
+      "pairs": 2404
+    },
+    {
+      "coverage_at_least": 0.4,
+      "pairs": 2333
+    },
+    {
+      "coverage_at_least": 0.5,
+      "pairs": 2258
+    },
+    {
+      "coverage_at_least": 0.6,
+      "pairs": 2197
+    },
+    {
+      "coverage_at_least": 0.7,
+      "pairs": 2145
+    },
+    {
+      "coverage_at_least": 0.8,
+      "pairs": 2096
+    },
+    {
+      "coverage_at_least": 0.9,
+      "pairs": 2033
+    },
+    {
+      "coverage_at_least": 1,
+      "pairs": 1852
+    }
+  ],
+  "northstar": {
+    "current_period": [
+      "2026-11-24",
+      "2026-11-30"
+    ],
+    "current": 18,
+    "previous_period": [
+      "2026-11-17",
+      "2026-11-23"
+    ],
+    "previous": 7
+  },
+  "notebook_daily": [
+    {
+      "date": "2026-11-17",
+      "openers": 10,
+      "writers": 3,
+      "repeat_feedback_users": 0
+    },
+    {
+      "date": "2026-11-18",
+      "openers": 11,
+      "writers": 1,
+      "repeat_feedback_users": 0
+    },
+    {
+      "date": "2026-11-19",
+      "openers": 8,
+      "writers": 1,
+      "repeat_feedback_users": 1
+    },
+    {
+      "date": "2026-11-20",
+      "openers": 7,
+      "writers": 1,
+      "repeat_feedback_users": 0
+    },
+    {
+      "date": "2026-11-21",
+      "openers": 4,
+      "writers": 0,
+      "repeat_feedback_users": 0
+    },
+    {
+      "date": "2026-11-22",
+      "openers": 7,
+      "writers": 2,
+      "repeat_feedback_users": 1
+    },
+    {
+      "date": "2026-11-23",
+      "openers": 9,
+      "writers": 1,
+      "repeat_feedback_users": 0
+    },
+    {
+      "date": "2026-11-24",
+      "openers": 5,
+      "writers": 1,
+      "repeat_feedback_users": 1
+    },
+    {
+      "date": "2026-11-25",
+      "openers": 8,
+      "writers": 2,
+      "repeat_feedback_users": 2
+    },
+    {
+      "date": "2026-11-26",
+      "openers": 9,
+      "writers": 5,
+      "repeat_feedback_users": 3
+    },
+    {
+      "date": "2026-11-27",
+      "openers": 45,
+      "writers": 9,
+      "repeat_feedback_users": 7
+    },
+    {
+      "date": "2026-11-28",
+      "openers": 11,
+      "writers": 0,
+      "repeat_feedback_users": 0
+    },
+    {
+      "date": "2026-11-29",
+      "openers": 7,
+      "writers": 1,
+      "repeat_feedback_users": 1
+    },
+    {
+      "date": "2026-11-30",
+      "openers": 7,
+      "writers": 2,
+      "repeat_feedback_users": 1
+    }
+  ],
+  "breadth": {
+    "users_2plus": 172,
+    "active": 595
+  },
+  "segments": [
+    {
+      "segment": "Ghé qua",
+      "users": 314,
+      "share_pct": 52.7731,
+      "video_pairs": 1183,
+      "complete_pairs": 121,
+      "completion_pct": 10.2282,
+      "ai_authored_users": 52,
+      "ai_authored_messages": 212,
+      "notebook_writers": 7,
+      "notebook_ideas": 22,
+      "mean_active_dates": 1.369
+    },
+    {
+      "segment": "Đều đặn",
+      "users": 195,
+      "share_pct": 32.7731,
+      "video_pairs": 2092,
+      "complete_pairs": 951,
+      "completion_pct": 45.4589,
+      "ai_authored_users": 33,
+      "ai_authored_messages": 47,
+      "notebook_writers": 0,
+      "notebook_ideas": 0,
+      "mean_active_dates": 5.113
+    },
+    {
+      "segment": "Chủ động",
+      "users": 86,
+      "share_pct": 14.4538,
+      "video_pairs": 1675,
+      "complete_pairs": 1024,
+      "completion_pct": 61.1343,
+      "ai_authored_users": 82,
+      "ai_authored_messages": 827,
+      "notebook_writers": 19,
+      "notebook_ideas": 80,
+      "mean_active_dates": 6.849
+    }
+  ],
+  "pro_users": [
+    {
+      "ma_hv": "HV2F457E",
+      "class": "AI20K Level 3-4",
+      "segment": "Chủ động",
+      "active_dates": 15,
+      "authored_messages": 45,
+      "ai_replies": 2,
+      "written_ideas": 0,
+      "completed_videos": 4,
+      "known_pairs": 17,
+      "ended_pairs": 4
+    },
+    {
+      "ma_hv": "HV2CCF09",
+      "class": "AI20K Level 3-4",
+      "segment": "Chủ động",
+      "active_dates": 5,
+      "authored_messages": 38,
+      "ai_replies": 30,
+      "written_ideas": 0,
+      "completed_videos": 21,
+      "known_pairs": 24,
+      "ended_pairs": 21
+    },
+    {
+      "ma_hv": "HV949369",
+      "class": "AI20K Level 3-4",
+      "segment": "Chủ động",
+      "active_dates": 7,
+      "authored_messages": 34,
+      "ai_replies": 6,
+      "written_ideas": 0,
+      "completed_videos": 23,
+      "known_pairs": 25,
+      "ended_pairs": 21
+    },
+    {
+      "ma_hv": "HVFE6ABE",
+      "class": "AI20K Level 3-4",
+      "segment": "Chủ động",
+      "active_dates": 15,
+      "authored_messages": 23,
+      "ai_replies": 4,
+      "written_ideas": 19,
+      "completed_videos": 53,
+      "known_pairs": 57,
+      "ended_pairs": 52
+    }
+  ],
+  "hypotheses": {
+    "ai_authored_vs_not": {
+      "authored": {
+        "users": 167,
+        "pairs": 2431,
+        "completed": 1346,
+        "completion_pct": 55.3682
+      },
+      "others": {
+        "users": 428,
+        "pairs": 2519,
+        "completed": 750,
+        "completion_pct": 29.7737
+      }
+    },
+    "notebook_vs_not": {
+      "writers": {
+        "users": 26,
+        "pairs": 319,
+        "completed": 157,
+        "completion_pct": 49.2163
+      },
+      "others": {
+        "users": 569,
+        "pairs": 4631,
+        "completed": 1939,
+        "completion_pct": 41.87
+      }
+    },
+    "ai_reply_vs_not": {
+      "reply": {
+        "users": 41,
+        "pairs": 697,
+        "completed": 404,
+        "completion_pct": 57.9627
+      },
+      "others": {
+        "users": 554,
+        "pairs": 4253,
+        "completed": 1692,
+        "completion_pct": 39.7837
+      }
+    }
+  },
+  "daily_active": [
+    {
+      "date": "2026-10-08",
+      "users": 3
+    },
+    {
+      "date": "2026-10-09",
+      "users": 2
+    },
+    {
+      "date": "2026-10-11",
+      "users": 1
+    },
+    {
+      "date": "2026-10-12",
+      "users": 1
+    },
+    {
+      "date": "2026-10-13",
+      "users": 22
+    },
+    {
+      "date": "2026-10-14",
+      "users": 50
+    },
+    {
+      "date": "2026-10-15",
+      "users": 25
+    },
+    {
+      "date": "2026-10-16",
+      "users": 9
+    },
+    {
+      "date": "2026-10-17",
+      "users": 3
+    },
+    {
+      "date": "2026-10-19",
+      "users": 3
+    },
+    {
+      "date": "2026-10-20",
+      "users": 3
+    },
+    {
+      "date": "2026-10-21",
+      "users": 3
+    },
+    {
+      "date": "2026-10-22",
+      "users": 1
+    },
+    {
+      "date": "2026-10-23",
+      "users": 3
+    },
+    {
+      "date": "2026-10-24",
+      "users": 2
+    },
+    {
+      "date": "2026-10-25",
+      "users": 1
+    },
+    {
+      "date": "2026-10-26",
+      "users": 4
+    },
+    {
+      "date": "2026-10-27",
+      "users": 2
+    },
+    {
+      "date": "2026-10-28",
+      "users": 3
+    },
+    {
+      "date": "2026-10-29",
+      "users": 2
+    },
+    {
+      "date": "2026-10-30",
+      "users": 2
+    },
+    {
+      "date": "2026-11-01",
+      "users": 1
+    },
+    {
+      "date": "2026-11-03",
+      "users": 2
+    },
+    {
+      "date": "2026-11-05",
+      "users": 31
+    },
+    {
+      "date": "2026-11-06",
+      "users": 27
+    },
+    {
+      "date": "2026-11-07",
+      "users": 2
+    },
+    {
+      "date": "2026-11-08",
+      "users": 23
+    },
+    {
+      "date": "2026-11-09",
+      "users": 177
+    },
+    {
+      "date": "2026-11-10",
+      "users": 193
+    },
+    {
+      "date": "2026-11-11",
+      "users": 133
+    },
+    {
+      "date": "2026-11-12",
+      "users": 133
+    },
+    {
+      "date": "2026-11-13",
+      "users": 96
+    },
+    {
+      "date": "2026-11-14",
+      "users": 78
+    },
+    {
+      "date": "2026-11-15",
+      "users": 44
+    },
+    {
+      "date": "2026-11-16",
+      "users": 117
+    },
+    {
+      "date": "2026-11-17",
+      "users": 88
+    },
+    {
+      "date": "2026-11-18",
+      "users": 53
+    },
+    {
+      "date": "2026-11-19",
+      "users": 39
+    },
+    {
+      "date": "2026-11-20",
+      "users": 39
+    },
+    {
+      "date": "2026-11-21",
+      "users": 33
+    },
+    {
+      "date": "2026-11-22",
+      "users": 48
+    },
+    {
+      "date": "2026-11-23",
+      "users": 44
+    },
+    {
+      "date": "2026-11-24",
+      "users": 40
+    },
+    {
+      "date": "2026-11-25",
+      "users": 58
+    },
+    {
+      "date": "2026-11-26",
+      "users": 40
+    },
+    {
+      "date": "2026-11-27",
+      "users": 118
+    },
+    {
+      "date": "2026-11-28",
+      "users": 71
+    },
+    {
+      "date": "2026-11-29",
+      "users": 61
+    },
+    {
+      "date": "2026-11-30",
+      "users": 82
+    }
+  ]
+}

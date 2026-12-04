@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "decided_before_calculation": "2026-12-04",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "window_start": "2026-10-07 00:00:00",
+  "window_end_exclusive": "2026-12-01 00:00:00",
+  "notebook_start": "2026-11-17 00:00:00",
+  "excluded_groups": ["dev", "labcoach-k3"],
+  "unknown_group": "retain unless specific evidence; sensitivity also excludes unknown group",
+  "video_unit": "one learner x video in the analysis window",
+  "video_complete_coverage": 0.8,
+  "video_unknown_duration": "exclude from completion denominator; report count separately",
+  "video_intervals": "clip to [0,duration], union overlaps across events; do not count empty flush as watch time",
+  "active": "union of learner-initiated 02 events except logout, 04 video_opened, 05 learner messages, 07 create/update, 08 events except automatic reminder shown; exclude 06 automatic AI exposure",
+  "activation": "first pair that reaches 80% within 7 days of first observed learning action, new-observed cohort only, adequate follow-up",
+  "retention": "from first observed learning action, qualifying learning action in days 7-13; restrict denominator to learners observed early enough",
+  "return_action": "video_opened, non-button substantive chat, written notebook entry or explicit notebook review/listen/click",
+  "north_star": "distinct learners with at least one written notebook idea receiving feedback in final complete 7-day window; proxy of value, not independent understanding score",
+  "segments": "active>=3 dates and (>=3 authored chat messages or >=1 nonempty notebook entry): pro; otherwise >=3 dates: regular; remainder: occasional",
+  "samples": {"codebook_B": 50, "model": 300, "video_audit": 10, "seed": 20261204},
+  "privacy": "raw text slices stay in sibling .lab-private; publish only counts, IDs/labels and short paraphrases",
+  "human_checks": "AI independent trace audit and AI-assisted pro reviews must not be reported as human manual work"
+}

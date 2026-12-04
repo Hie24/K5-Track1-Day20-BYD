@@ -1,0 +1,128 @@
+{
+  "audit_type": "Tự kiểm tra định tính sau khi đóng băng, không phải đối chiếu nhãn người độc lập",
+  "frozen_labels_sha256": "CFA7D206E57F7B7C2476B17C033F3B504CC554BB22DA0EDBDE62EFDE9703AC4C",
+  "frozen_labels_unchanged": true,
+  "reviewed_sample_ids": [
+    "T02148",
+    "T01032",
+    "T01281",
+    "T01529",
+    "T01699",
+    "T01422",
+    "T00857",
+    "T00881",
+    "T01208",
+    "T01983",
+    "T01847",
+    "T01284",
+    "T00861",
+    "T00688",
+    "T01277",
+    "T00641",
+    "T02116",
+    "T01521",
+    "T01148",
+    "T01120"
+  ],
+  "corrections": [
+    {
+      "ma_tin": "T02148",
+      "original_A": "hoi_sau",
+      "original_B": "giai_thich_quan_he",
+      "corrected_A": "tu_hoi",
+      "corrected_B": "giai_thich_quan_he",
+      "evidence_rule": "Tin hiện tại lặp phần mở đầu của câu hỏi ngay trước và bỏ phần hỏi phân biệt, không thêm câu hỏi sâu mới. Luật A3 quy định hỏi lại gần nguyên câu cũ là tu_hoi; ban đầu đã quá coi trọng dấu hiệu chưa hiểu.",
+      "found_after_freezing": true
+    },
+    {
+      "ma_tin": "T00857",
+      "original_A": "tu_hoi",
+      "original_B": "huong_dan_ap_dung",
+      "corrected_A": "tu_hoi",
+      "corrected_B": "luyen_tap_kiem_tra",
+      "evidence_rule": "Tin vừa trả lời câu kiểm tra phân loại prompt của AI, vừa hỏi có nên dùng cách đó. Luật B ưu tiên luyện tập hơn áp dụng khi nhiều nhu cầu ngang nhau; nhãn ban đầu chỉ chú ý câu xin lời khuyên ở cuối.",
+      "found_after_freezing": true
+    },
+    {
+      "ma_tin": "T01120",
+      "original_A": "hoi_sau",
+      "original_B": "huong_dan_ap_dung",
+      "corrected_A": "hoi_sau",
+      "corrected_B": "giai_thich_quan_he",
+      "evidence_rule": "Tin hiện tại chỉ xin ví dụ để hiểu phần đối chiếu quan hệ độc lập/phụ thuộc giữa các lần gọi công cụ. Không đưa quy trình cụ thể cần chọn hoặc xin thao tác/cấu hình. Theo định nghĩa B và luật phân xử 5, giải thích lại quan hệ/cơ chế phù hợp hơn áp dụng; nhãn gốc đã kế thừa quá mạnh dạng hỏi khi nào dùng ở lượt trước.",
+      "found_after_freezing": true,
+      "review_trigger": "Parent đề nghị kiểm tra ranh giới sau đóng băng; đọc lại ngữ cảnh gốc và bộ B trước khi quyết định, không có nhãn người chuẩn."
+    }
+  ],
+  "unresolved_boundaries": [
+    {
+      "ma_tin": "T01529",
+      "issue": "Nội dung dài có dáng tổng hợp tài liệu, nhưng không có slide gốc hoặc văn bản nguồn để xác nhận chép nguyên. Không sửa thành bam_nut chỉ từ phong cách."
+    },
+    {
+      "ma_tin": "T00861",
+      "issue": "Giải thích causal rất ngắn có thể giáp ranh đáp theo khuôn và ý riêng; chưa có căn cứ đủ chắc để tuyên bố nhãn gốc sai."
+    },
+    {
+      "ma_tin": "T00641",
+      "issue": "Có nguyên nhân rõ trong tin nhưng không có tiền đề hay câu AI để kiểm tra; chưa đủ căn cứ sửa nhãn kiến tạo chỉ từ độ ngắn."
+    },
+    {
+      "ma_tin": "T02116",
+      "issue": "Dấu hỏi sau giải thích có thể thể hiện bối rối, nhưng thiếu yêu cầu ngôn ngữ để xác nhận đào sâu; giữ nhãn gốc và ghi nhận ranh giới."
+    }
+  ],
+  "confirmed_correction_count": 3,
+  "conclusion": "Tìm thấy 3 lỗi áp dụng bộ luật qua hai lượt kiểm tra định tính sau đóng băng (1 ở A, 2 ở B). Lượt đầu tìm 2 lỗi; lượt bổ sung theo đề nghị parent tìm thêm 1 lỗi nhu cầu B sau khi đọc lại ngữ cảnh. Không sửa file dự đoán gốc; đây không phải nhãn chuẩn độc lập hay ước lượng độ chính xác.",
+  "model": {
+    "identity": "Codex current inherited model",
+    "exact_model_id_known": false,
+    "execution": "semantic agent judgments; no separate model API"
+  },
+  "evaluation": {
+    "v1_all": {
+      "matched": 30,
+      "total": 30
+    },
+    "v1_development": {
+      "matched": 15,
+      "total": 15
+    },
+    "v1_holdout": {
+      "matched": 15,
+      "total": 15
+    },
+    "v2_holdout": {
+      "matched": 15,
+      "total": 15
+    },
+    "holdout_improvement_percentage_points": 0,
+    "evaluation_errors": [],
+    "gold_limitation": "human labels adjudicated with AI assistance; not fully independent human gold",
+    "B_independently_validated": false
+  },
+  "frozen_distribution": {
+    "total": 300,
+    "A": {
+      "tu_hoi": 97,
+      "coc_loc": 22,
+      "hoi_sau": 45,
+      "bam_nut": 84,
+      "neu_y_rieng": 19,
+      "dap_ngan": 30,
+      "ngoai_bai": 3
+    },
+    "B": {
+      "tong_hop_tra_cuu": 20,
+      "hieu_khai_niem": 63,
+      "giao_tiep_ngoai_hoc": 21,
+      "giai_thich_quan_he": 87,
+      "huong_dan_ap_dung": 41,
+      "luyen_tap_kiem_tra": 62,
+      "chua_ro": 6
+    },
+    "unique_ids": 300,
+    "exact_manifest_id_set": true
+  },
+  "privacy": "Only pseudonymous message IDs and short paraphrases; no learner message text or identity fields."
+}
