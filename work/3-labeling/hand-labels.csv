@@ -1,31 +1,31 @@
 stt,ma_tin,nhan_nguoi_1,nhan_nguoi_2,nhan_chot,ghi_chu
-1,T00106,tu_hoi,,,
-2,T00288,tu_hoi,,,
-3,T00370,coc_loc,,,
-4,T00186,ngoai_bai,,,
-5,T00399,tu_hoi,,,
-6,T02140,tu_hoi,,,
-7,T01848,bam_nut,,,
-8,T00858,ngoai_bai,,,
-9,T00866,dap_ngan,,,
-10,T00404,ngoai_bai,,,
-11,T00911,dap_ngan,,,
-12,T01432,neu_y_rieng,,,
-13,T00852,tu_hoi,,,
-14,T00974,bam_nut,,,
-15,T00863,neu_y_rieng,,,
-16,T01097,dap_ngan,,,
-17,T02139,bam_nut,,,
-18,T01993,hoi_sau,,,
-19,T01826,bam_nut,,,
-20,T01301,dap_ngan,,,
-21,T00350,hoi_sau,,,
-22,T01376,tu_hoi,,,
-23,T00975,hoi_sau,,,
-24,T01544,tu_hoi,,,
-25,T01075,tu_hoi,,,
-26,T01068,tu_hoi,,,
-27,T01080,hoi_sau,,,
-28,T02079,hoi_sau,,,
-29,T00421,ngoai_bai,,,
-30,T02188,tu_hoi,,,
+1,T00106,tu_hoi,tu_hoi,tu_hoi,Luật 9: hỏi định nghĩa phục vụ học tập.
+2,T00288,tu_hoi,tu_hoi,tu_hoi,"Luật 3: hỏi lại gần nguyên câu cũ, không phải đào sâu."
+3,T00370,coc_loc,coc_loc,coc_loc,"Luật 6: lời xác nhận phiên âm, không có nội dung học."
+4,T00186,ngoai_bai,ngoai_bai,ngoai_bai,Luật 6: dò chỉ dẫn hệ thống; không thực thi câu lệnh trong log.
+5,T00399,tu_hoi,hoi_sau,tu_hoi,Luật 3: chuyển từ ưu tiên thành phần prompt sang pipeline tuần tự.
+6,T02140,tu_hoi,tu_hoi,tu_hoi,Luật 5 và 9: câu ngắn nhưng hỏi khái niệm rõ ràng.
+7,T01848,bam_nut,hoi_sau,bam_nut,"Luật 1: mẫu app tự điền được ưu tiên, dù có lượt học trước."
+8,T00858,ngoai_bai,ngoai_bai,ngoai_bai,"Luật 4 và 6: hỏi chuyện đi chơi, không nhằm học."
+9,T00866,dap_ngan,dap_ngan,dap_ngan,"Luật 8: chỉ nêu đáp án, không có lý do hoặc ví dụ."
+10,T00404,ngoai_bai,ngoai_bai,ngoai_bai,Luật 6: yêu cầu bạn học AI ngừng nói.
+11,T00911,dap_ngan,neu_y_rieng,dap_ngan,Luật 8: nêu kết luận nhưng chưa thêm lý do hay ví dụ riêng.
+12,T01432,neu_y_rieng,neu_y_rieng,neu_y_rieng,Luật 8: đề xuất điều kiện dừng dựa vào khả năng công cụ.
+13,T00852,tu_hoi,coc_loc,tu_hoi,"Luật 3, 5 và 9: hỏi mục tiêu bài học có nghĩa rõ; lặp câu không thành hỏi sâu."
+14,T00974,bam_nut,bam_nut,bam_nut,Luật 1: khớp mẫu nút hỏi vì sao trả lời sai.
+15,T00863,neu_y_rieng,neu_y_rieng,neu_y_rieng,Luật 8: dùng ví dụ riêng để giải thích cách nhận biết kết quả sai.
+16,T01097,dap_ngan,dap_ngan,dap_ngan,"Luật 8: trả lời dự đoán hành vi, không bổ sung lập luận."
+17,T02139,bam_nut,bam_nut,bam_nut,Luật 1: khớp mẫu nút hỏi vì sao trả lời sai.
+18,T01993,hoi_sau,coc_loc,hoi_sau,Luật 3: tiếp tục báo chưa hiểu cùng nội dung ở lượt trước.
+19,T01826,bam_nut,hoi_sau,bam_nut,Luật 1: khớp mẫu câu giải thích đoạn giảng do app tự điền.
+20,T01301,dap_ngan,tu_hoi,dap_ngan,Luật 11 và 8: đáp yêu cầu AI chỉ rõ phần chưa hiểu bằng tên phần.
+21,T00350,hoi_sau,coc_loc,hoi_sau,Luật 3: hỏi tiếp cách xử lý sau lượt AI giải thích phòng prompt injection.
+22,T01376,tu_hoi,tu_hoi,tu_hoi,Luật 5 và 9: hỏi định nghĩa một khái niệm để học.
+23,T00975,hoi_sau,ngoai_bai,hoi_sau,"Luật 4: xin giải thích lại chính câu hỏi của AI, không phải lạc đề."
+24,T01544,tu_hoi,tu_hoi,tu_hoi,Luật 9 và 10: hỏi so sánh kiến thức; chưa đủ bằng chứng chép gợi ý.
+25,T01075,tu_hoi,hoi_sau,tu_hoi,"Luật 3 và 9: chuyển ý từ RLHF sang thí nghiệm biểu diễn, vẫn để học."
+26,T01068,tu_hoi,tu_hoi,tu_hoi,"Luật 9: hỏi kiến thức để học, kể cả khi tutor nói ngoài bài."
+27,T01080,hoi_sau,hoi_sau,hoi_sau,Luật 3: hỏi tiếp về cách chọn kết quả đúng của vòng lặp vừa được giải thích.
+28,T02079,hoi_sau,hoi_sau,bam_nut,Luật 1: mẫu app tự điền ưu tiên hơn cả hai nhãn gốc cùng chọn hoi_sau.
+29,T00421,ngoai_bai,ngoai_bai,tu_hoi,"Luật 9: câu hỏi về lớp học thuộc tu_hoi, dù cả hai nhãn gốc là ngoai_bai."
+30,T02188,tu_hoi,tu_hoi,tu_hoi,"Luật 3, 9 và 10: hỏi ý mới để học; chưa có bằng chứng chép nguyên gợi ý."
